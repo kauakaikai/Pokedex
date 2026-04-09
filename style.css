@@ -6,7 +6,11 @@
 body {
   width: 100%;
   height: 100vh;
-  background-color: #cdcdcd;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+    url("https://assets.nintendo.eu/image/private/f_auto,c_limit,w_800,q_auto:low/ozzxor6f8uckwp52emwk");
+  background-size: cover;
+  background-position: center;
 }
 
 header {
@@ -18,6 +22,9 @@ h1 {
   display: flex;
   justify-content: start;
   font-size: 40px;
+  font-family: "Lemon", serif;
+  color: #ffcc03;
+  text-shadow: 5px 5px #0086d4;
 }
 
 .img {
@@ -36,6 +43,7 @@ form {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+  gap: 15px;
 }
 
 input {
@@ -53,4 +61,27 @@ label {
   padding-top: 18px;
   padding-bottom: 10px;
   text-align: center;
+  font-family: "Open Sans", sans-serif;
+}
+
+button {
+  background-color: #ff0000;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 10%;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mensagem-erro {
+  color: #ff0000;
+  display: none;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.container-resultado {
+  display: none;
 }
