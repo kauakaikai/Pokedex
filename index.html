@@ -15,6 +15,7 @@
 
     <div class="img">
       <img
+        id="imagem-central"
         src="https://static.wikia.nocookie.net/pokemon-vpk/images/4/45/Pok%C3%A9_Bola.png/revision/latest?cb=20160904234552&path-prefix=pt-br"
         alt="Pokebola"
       />
@@ -31,25 +32,13 @@
       <button type="submit">Buscar</button>
     </form>
 
-    <div
-      id="resultado-pokemon"
-      class="container-resultado"
-      style="display: none"
-    >
+    <div id="resultado-pokemon" class="container-resultado">
       <img id="pokemon-sprite" src="" alt="Sprite do Pokemon" />
       <h2 id="pokemon-nome"></h2>
       <div id="pokemon-tipos"></div>
     </div>
 
-    <div
-      id="mensagem-erro"
-      style="
-        color: #ff0000;
-        display: none;
-        text-align: center;
-        margin-top: 20px;
-      "
-    >
+    <div id="mensagem-erro" class="mensagem-erro">
       <strong>Pokémon não encontrado!</strong>
     </div>
 

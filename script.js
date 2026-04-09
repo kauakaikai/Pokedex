@@ -35,7 +35,7 @@ formulario.addEventListener("submit", async (event) => {
       tiposContainer.appendChild(span);
     });
 
-    areaResultado.style.display = "block";
+    areaResultado.style.display = "flex";
   } catch (erro) {
     areaErro.style.display = "block";
   }

@@ -85,3 +85,16 @@ button {
 .container-resultado {
   display: none;
 }
+
+#resultado-pokemon {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+}
+
+#pokemon-sprite {
+  width: 150px;
+  height: auto;
+}
